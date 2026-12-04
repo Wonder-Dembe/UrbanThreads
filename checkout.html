@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Urban Threads</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="cart-page">
+
+    <header>
+        <nav>
+            <h2 class="logo">URBAN THREADS.</h2>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="cart.html">Cart</a>
+                <a href="login.html">Account</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="cart-container">
+        <div class="cart-heading">
+            <div>
+                <p class="cart-label">ALMOST THERE</p>
+                <h1>Checkout</h1>
+                <p>Enter your delivery details to complete your order.</p>
+            </div>
+            <a href="cart.html" class="continue-shopping">
+                ← Back to Cart
+            </a>
+        </div>
+
+        <div id="checkout-message"></div>
+
+        <div class="cart-layout" id="checkout-layout">
+
+            <section class="cart-products">
+                <h2>Delivery Information</h2>
+
+                <form id="checkout-form">
+
+                    <label for="customer-name">Full Name</label>
+                    <input type="text" id="customer-name" required>
+
+                    <label for="customer-email">Email Address</label>
+                    <input type="email" id="customer-email" required>
+
+                    <label for="customer-phone">Contact Number</label>
+                    <input type="tel" id="customer-phone"
+                           required placeholder="e.g. 0712345678">
+
+                    <label for="delivery-address">Street Address</label>
+                    <input type="text" id="delivery-address"
+                           required placeholder="House number and street">
+
+                    <label for="delivery-city">City / Town</label>
+                    <input type="text" id="delivery-city" required>
+
+                    <label for="delivery-postal">Postal Code</label>
+                    <input type="text" id="delivery-postal" required>
+
+                    <label for="delivery-notes">Delivery Notes (Optional)</label>
+                    <textarea id="delivery-notes"
+                              rows="3"
+                              placeholder="Any special delivery instructions?"></textarea>
+
+                    <button type="submit" id="place-order-button"
+                            class="checkout-btn">
+                        Place Order
+                    </button>
+
+                </form>
+            </section>
+
+            <aside class="cart-summary">
+                <h2>Your Order</h2>
+
+                <div id="checkout-items">
+                    Loading order...
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <strong id="checkout-subtotal">R0.00</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span>Delivery</span>
+                    <strong>R0.00</strong>
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-line grand-total">
+                    <span>Total</span>
+                    <strong id="checkout-total">R0.00</strong>
+                </div>
+
+                <p class="secure-message">
+                    Demo checkout. No payment will be processed.
+                </p>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer class="cart-footer">
+        <p>© 2026 Urban Threads. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="js/checkout.js"></script>
+    <script type="module" src="js/navbar.js"></script>
+</body>
+</html>
